@@ -46,7 +46,7 @@ Truth? Cold calling isn't dead. Most people are just doing it spectacularly wron
 
 But here's where it gets interesting (and frustrating). Most investors we onboard think success means dialing 500 numbers a day. Volume over everything. Wrong playbook entirely.
 
-After onboarding [200+ clients over the past two years](/blog/2026/04/04/cold-calling-roi-conversion-rates-2026), we've spotted the pattern. Successful investors in 2026 aren't dialing more — they're dialing smarter. Way smarter.
+After onboarding [500+ clients across niches](/blog/2026/04/04/cold-calling-roi-conversion-rates-2026), we've spotted the pattern. Successful investors in 2026 aren't dialing more — they're dialing smarter. Way smarter.
 
 Old-school approach: buy a massive list from [ListSource](https://listsource.com), blast through it with generic scripts, hope something sticks.
 
@@ -272,7 +272,7 @@ One [Televista client](/about.html) in Phoenix — wholesale operation focused o
 
 Our [package details](/pricing.html) starts at **$1,500/month** for full campaign management. That includes lists, callers, follow-up sequences, and appointment setting. Most investors spend more than that trying to DIY it — and get terrible results.
 
-The [200+ clients we've onboarded](/blog/2026/04/04/cold-calling-roi-conversion-rates-2026) over the past two years chose us for one reason: they'd rather close deals than babysit dialers.
+The [500+ clients we've served](/blog/2026/04/04/cold-calling-roi-conversion-rates-2026) across niches chose us for one reason: they'd rather close deals than babysit dialers.
 
 Want to see how this works for your market? [Book a strategy call](/contact.html) and we'll break down the numbers specific to your area.
 
@@ -288,7 +288,7 @@ Traditional lead sources are getting hammered. Facebook ad costs up 34% year-ove
 
 Why? Market consolidation.
 
-Smaller wholesalers and flippers can't afford $8,000/month marketing budgets anymore. They're dropping out, leaving more opportunities for investors who can actually pick up the phone. We've onboarded 200+ clients over the past two years, and the pattern's clear — [direct calling consistently outperforms digital marketing](/blog/2026/04/04/cold-calling-roi-conversion-rates-2026) when markets get choppy.
+Smaller wholesalers and flippers can't afford $8,000/month marketing budgets anymore. They're dropping out, leaving more opportunities for investors who can actually pick up the phone. We've onboarded 500+ clients across niches, and the pattern's clear — [direct calling consistently outperforms digital marketing](/blog/2026/04/04/cold-calling-roi-conversion-rates-2026) when markets get choppy.
 
 > **Key Stat:** Cold calling ROI stays stable during recessions while digital ad performance tanks.
 

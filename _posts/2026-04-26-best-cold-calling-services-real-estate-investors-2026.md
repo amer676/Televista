@@ -85,7 +85,7 @@ The reality most investors miss? These aren't just calling services. You're buyi
 
 Look, I'm biased — but the numbers don't lie.
 
-We've run **200+ cold calling campaigns** across real estate, solar, and B2B over the past three years. Started with 12 clients. Now we're at [200+ active accounts](https://televistaleadgeneration.com/blog/2026/04/20/cold-calling-hacks-real-estate-2026). Most companies would've hired armies of junior reps and watched quality tank. We went the opposite direction.
+We've run **200+ cold calling campaigns** across real estate, solar, and B2B over the past three years. Started with 12 clients. Now we've served [500+ clients across niches](https://televistaleadgeneration.com/blog/2026/04/20/cold-calling-hacks-real-estate-2026). Most companies would've hired armies of junior reps and watched quality tank. We went the opposite direction.
 
 Every [Televista](/) client gets senior callers only. No offshore teams. No fresh college grads reading scripts like robots. When you're paying $3-5k per appointment in some markets, you can't afford amateurs dialing for dollars.
 

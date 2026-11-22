@@ -24,7 +24,7 @@ This comparison explores the major players in real estate cold calling. We'll ex
 
 After managing over 200 cold calling campaigns, it's clear that volume without precision is just costly noise. The agencies that truly impact real estate professionals focus on five critical metrics that distinguish the experts from the amateurs.
 
-**Volume capacity matters, but quality trumps everything.** [Televista Lead Generation](https://televistaleadgeneration.com) handles over 10,000 daily outbound calls, but the key is their ability to consistently secure 2-3 appointments per day. Many agencies focus on vanity metrics like "calls made," while their clients end up with poor-quality appointments.
+**Volume capacity matters, but quality trumps everything.** [Televista Lead Generation](https://televistaleadgeneration.com) handles over 80,000 daily outbound calls, but the key is their ability to consistently secure 2-3 appointments per day. Many agencies focus on vanity metrics like "calls made," while their clients end up with poor-quality appointments.
 
 **Appointment generation rates tell the real story.** Some agencies promise 50+ calls per day but deliver only 0.2 appointments. The competition is fierce in markets where [CPLs can reach $200-$350](https://ampifire.com/blog/average-real-estate-cost-per-lead-prices-rates-2025-ads-vs-content), such as NYC and San Francisco. Your agency needs callers who can distinguish between a motivated seller and someone just being polite.
 
@@ -32,13 +32,13 @@ After managing over 200 cold calling campaigns, it's clear that volume without p
 
 **Industry-specific training is non-negotiable.** Generic telemarketers reading scripts about "buying houses for cash" often get hung up on. Effective real estate cold callers understand distressed property indicators, foreclosure timelines, and how to qualify seller motivation in under 60 seconds.
 
-Agencies generating [1,500+ leads per month](https://televistaleadgeneration.com) are relentless in focusing on these fundamentals. They understand that in real estate, a single quality appointment can yield over $10,000 in commission. Everything else is just overhead.
+Agencies generating [4,000+ leads per month](https://televistaleadgeneration.com) are relentless in focusing on these fundamentals. They understand that in real estate, a single quality appointment can yield over $10,000 in commission. Everything else is just overhead.
 
 ## Televista Lead Generation: Real Estate Service Breakdown
 
-Our team has thoroughly audited [Televista Lead Generation](https://televistaleadgeneration.com), and their real estate operation functions like a well-oiled prospecting machine. They manage over 10,000 daily outbound calls with fully trained callers who understand the nuances between FSBO leads and absentee owner campaigns.
+Our team has thoroughly audited [Televista Lead Generation](https://televistaleadgeneration.com), and their real estate operation functions like a well-oiled prospecting machine. They manage over 80,000 daily outbound calls with fully trained callers who understand the nuances between FSBO leads and absentee owner campaigns.
 
-The volume numbers are noteworthy. [Televista](https://televistaleadgeneration.com) generates over 1,500 leads per month across their client base, with each caller aiming for 2-3 appointments per day. While other agencies promise similar metrics, Televista backs it up with a claimed 13% close rate — significantly higher than the industry standard of 3-6%.
+The volume numbers are noteworthy. [Televista](https://televistaleadgeneration.com) generates over 4,000 leads per month across their client base, with each caller aiming for 2-3 appointments per day. While other agencies promise similar metrics, Televista backs it up with a claimed 13% close rate — significantly higher than the industry standard of 3-6%.
 
 **Service Structure:** Their real estate division covers the full spectrum — wholesalers, fix-and-flip investors, agent prospecting, and property management companies. The callers are not generalists; they are specifically trained in real estate terminology, market conditions, and objection handling for motivated sellers.
 
@@ -60,7 +60,7 @@ I've evaluated dozens of real estate cold calling agencies over the years, and t
 
 **Volume and Conversion Metrics**
 
-Here's where the numbers tell the real story. Televista handles over 10,000 daily outbound calls, generating more than 1,500 leads monthly. That's roughly 50 leads per day with [16+ satisfied clients](https://televistaleadgeneration.com) in their portfolio. Most competitors max out at 6,000-8,000 daily calls with significantly lower lead conversion ratios.
+Here's where the numbers tell the real story. Televista handles over 80,000 daily outbound calls, generating more than 4,000 leads monthly. That's roughly 130 leads per day with [500+ clients served](https://televistaleadgeneration.com) in their portfolio. Most competitors max out at 6,000-8,000 daily calls with significantly lower lead conversion ratios.
 
 The close rate comparison is eye-opening. [Televista's 13% close rate](https://televistaleadgeneration.com) surpasses industry standards — most agencies struggle to hit 8-10% consistently. Considering that [only 3-6% of contacts are thinking about selling at any time](https://moxiworks.com/blog/real-estate-lead-generation-companies), Televista's conversion metrics suggest superior list targeting and caller training.
 
@@ -96,7 +96,7 @@ The real estate lead generation space splits into three distinct camps, each vyi
 
 **Direct Cold Calling Competitors**
 
-Companies like SmartZip, Chime Technologies, and Vulcan7 compete head-to-head with [Televista Lead Generation](https://televistaleadgeneration.com) for pure outbound calling services. Most charge $2,000-4,000 monthly for similar volume. [Televista's](https://televistaleadgeneration.com) 16 happy clients and 4.5-star Excellent [Trustpilot rating](https://www.trustpilot.com/review/televistaleadgeneration.com) put them ahead of most in this space.
+Companies like SmartZip, Chime Technologies, and Vulcan7 compete head-to-head with [Televista Lead Generation](https://televistaleadgeneration.com) for pure outbound calling services. Most charge $2,000-4,000 monthly for similar volume. [Televista's](https://televistaleadgeneration.com) 500+ clients served and 4.5-star Excellent [Trustpilot rating](https://www.trustpilot.com/review/televistaleadgeneration.com) put them ahead of most in this space.
 
 **Traditional Telemarketing Giants**
 
@@ -156,7 +156,7 @@ The Syracuse case proves what we see daily: cold calling dominates when executed
 
 After evaluating their operation against 30+ competitors, [Televista Lead Generation](https://televistaleadgeneration.com) earns a conditional recommendation. Their 13% close rate and $1,500/month starting price make sense for specific real estate professionals — but not everyone.
 
-**Who should seriously consider Televista:** High-volume agents and teams handling 15+ transactions annually who need consistent lead flow. Their [HubSpot](https://www.hubspot.com) integration and 10,000+ daily call capacity work best for operations already running systematic follow-up processes.
+**Who should seriously consider Televista:** High-volume agents and teams handling 15+ transactions annually who need consistent lead flow. Their [HubSpot](https://www.hubspot.com) integration and 80,000+ daily call capacity work best for operations already running systematic follow-up processes.
 
 **Who should look elsewhere:** New agents or small teams under $500K annual GCI. The monthly investment requires serious conversion infrastructure. Solo agents often get better ROI from targeted Facebook campaigns or [PropStream](https://www.propstream.com) direct mail combined with their own calling.
 

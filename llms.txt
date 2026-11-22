@@ -6,7 +6,7 @@ Televista is not a staffing company or VA provider. It is a hands-on, fully-mana
 
 - Service model: monthly retainer only (Starter $1,500/mo, Growth $2,500/mo, Scale $3,300/mo, Enterprise custom)
 - Output: 2-3 qualified appointments per full-time caller per day
-- Team: 25 active trained callers + 10 on standby, with acquisition managers, QA team, and dedicated account management
+- Team: 80+ active trained callers + 20 on standby, with acquisition managers, QA team, and dedicated account management
 - Tech: CallTools/VICIdial power dialer, bespoke AI lead scoring, n8n/Zapier automation, Twilio SMS, skip tracing
 - CRM support: GoHighLevel, HubSpot, Salesforce, REsimpli, Follow Up Boss, Podio, and others
 - Coverage: nationwide across all 50 US states with local phone numbers per market

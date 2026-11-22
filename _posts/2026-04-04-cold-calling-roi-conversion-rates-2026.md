@@ -13,7 +13,7 @@ author: "Televista Team"
 
 Three things every [real estate investor](/blog/2026/02/11/colorado-real-estate-investor-financing-2026/) tracks religiously: **number of dials made**, **appointments booked**, and **deals closed**. But here's what they don't track — the actual cost per closed deal.
 
-I know this because we've onboarded 200+ clients at [Televista](/services.html) over the past two years. Most can tell you they made 500 calls last week. Can't tell you if those calls were profitable.
+I know this because we've served 500+ clients at [Televista](/services.html) across niches. Most can tell you they made 500 calls last week. Can't tell you if those calls were profitable.
 
 **The paradox?** Cold calling is more measurable than Facebook ads or Google PPC. Every interaction gets logged. Every outcome gets tracked. Yet [SalesHive's cold calling ROI calculator](https://saleshive.com/cold-calling-guide/roi) exists because this blind spot is industry-wide.
 

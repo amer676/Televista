@@ -37,7 +37,7 @@ Nobody wants to admit it, but while the real estate world obsessed over chatbots
 
 The math isn't close.
 
-But here's the problem — [73% of investors still can't calculate their true ROI](/blog/2026/04/04/cold-calling-roi-conversion-rates-2026) from cold calling. They're flying blind. Our [Televista](/services.html) team has onboarded 200+ clients over two years, and the pattern's always the same: investors know cold calling works, but they're doing it wrong.
+But here's the problem — [73% of investors still can't calculate their true ROI](/blog/2026/04/04/cold-calling-roi-conversion-rates-2026) from cold calling. They're flying blind. Our [Televista](/services.html) team has onboarded 500+ clients across niches, and the pattern's always the same: investors know cold calling works, but they're doing it wrong.
 
 It's not about whether to pick up the phone. It's about using data to turn cold calling into a precision instrument. No fluff, no theory — just the unconventional techniques that separate closers from dialers.
 
@@ -284,7 +284,7 @@ Track against these benchmarks monthly. If you're not hitting high-performer num
 
 Look, I'll be honest — anyone can hire a call center and hope for the best.
 
-But **[Televista](/services.html) has onboarded 200+ clients** over the past two years ([Televista Blog: Cold Calling ROI 2026](/blog/2026/04/04/cold-calling-roi-conversion-rates-2026)). We've seen every possible way campaigns can implode. More importantly, we know exactly how to fix them.
+But **[Televista](/services.html) has onboarded 500+ clients** across niches ([Televista Blog: Cold Calling ROI 2026](/blog/2026/04/04/cold-calling-roi-conversion-rates-2026)). We've seen every possible way campaigns can implode. More importantly, we know exactly how to fix them.
 
 Most investors think they want more calls. Wrong. They want more deals. Huge difference.
 
@@ -317,7 +317,7 @@ Don't try to implement all ten hacks at once. I've watched investors burn out th
 
 Here's the thing about data-backed cold calling — the testing phase kills most campaigns before they start. You spend three months split-testing scripts while your competitors are closing deals with proven frameworks.
 
-[Televista has onboarded 200+ clients](/blog/2026/04/04/cold-calling-roi-conversion-rates-2026) over the past two years, which means we've already done the heavy lifting. The data exists. The frameworks work. Why reinvent the wheel when you could be dialing tomorrow?
+[Televista has onboarded 500+ clients](/blog/2026/04/04/cold-calling-roi-conversion-rates-2026) across niches, which means we've already done the heavy lifting. The data exists. The frameworks work. Why reinvent the wheel when you could be dialing tomorrow?
 
 One of our clients in Denver went from 2 deals per month to 8 using these exact strategies. Took six weeks to dial everything in properly.
 

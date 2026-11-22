@@ -254,7 +254,7 @@ You don't need 500 dials daily. Our [Televista](/services.html) clients hit 40+ 
 
 > **Pro tip:** Track "qualified conversations per hour" instead of calls per hour. I've seen agents double lead output by focusing on this one metric.
 
-**Revenue per conversation.** Take monthly closed commission divided by total conversations. Sounds obvious but most agents can't calculate this. [Televista's onboarded 200+ clients](/blog/2026/04/04/cold-calling-roi-conversion-rates-2026) and this metric predicts success better than any other.
+**Revenue per conversation.** Take monthly closed commission divided by total conversations. Sounds obvious but most agents can't calculate this. [Televista's served 500+ clients](/blog/2026/04/04/cold-calling-roi-conversion-rates-2026) and this metric predicts success better than any other.
 
 **Time to close from first call.** Average 45-60 days for qualified leads. Longer cycles often mean poor initial qualification.
 
@@ -282,7 +282,7 @@ Hit your target: 150-200 targeted dials daily with 12-15 qualified conversations
 
 > **Reality Check:** Most agents quit Week 2. The ones who push through? They're hitting 25-30 qualified leads by Month 2.
 
-**Your Next Action:** Book a [strategy call with Televista](/contact.html) if you want the system without the 30-day learning curve. We've onboarded 200+ clients who skip straight to Month 3 results.
+**Your Next Action:** Book a [strategy call with Televista](/contact.html) if you want the system without the 30-day learning curve. We've served 500+ clients who skip straight to Month 3 results.
 
 ## Related Articles
 

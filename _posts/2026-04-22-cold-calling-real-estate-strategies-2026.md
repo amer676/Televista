@@ -220,7 +220,7 @@ Most investors still wing it on timing. That's leaving money on the table — bi
 
 Most investors tap out after call #2. Huge mistake.
 
-**We've tracked this across [Televista's](https://televistaleadgeneration.com/services.html) 200+ clients:** 67% of appointments come from calls 4-8. Not the first touch. The follow-ups that most people never make.
+**We've tracked this across [Televista's](https://televistaleadgeneration.com/services.html) 500+ clients:** 67% of appointments come from calls 4-8. Not the first touch. The follow-ups that most people never make.
 
 But here's where everyone screws up — they use the same approach every time. "Just checking in" doesn't work. Your follow-up sequence needs to evolve based on new data points that surface between calls.
 
@@ -304,7 +304,7 @@ Most investors overthink this decision anyway. Any decent data beats calling bli
 
 Here's the reality. **Running data-backed [cold calling campaigns](https://televistaleadgeneration.com/blog/2023/09/22/crm-setup-guide-for-cold-calling-campaigns/) takes 40+ hours weekly.** List building, caller training, objection prep, follow-up sequences — it's a second full-time job. Most investors burn out after month two.
 
-[Televista](https://televistaleadgeneration.com) handles the whole mess. We've onboarded [200+ clients over the past two years](https://televistaleadgeneration.com/blog/2026/04/04/cold-calling-roi-conversion-rates-2026), and every campaign follows the same data-first workflow:
+[Televista](https://televistaleadgeneration.com) handles the whole mess. We've onboarded [500+ clients across niches](https://televistaleadgeneration.com/blog/2026/04/04/cold-calling-roi-conversion-rates-2026), and every campaign follows the same data-first workflow:
 
 **Data integration happens before your first call gets dialed.** [Our team](/about.html) pulls from [BatchData's property enrichment tools](https://batchdata.io/blog/real-estate-investment-analysis-tools) — mortgage histories, permit data, demographics, pre-foreclosure records. Then we layer in propensity scoring. Your North Alabama House Buyer campaign? We identified 340 high-propensity leads from a 2,800-record FSBO list. Skip-traced to 89% accuracy.
 

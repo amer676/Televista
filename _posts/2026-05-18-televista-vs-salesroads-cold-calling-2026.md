@@ -65,7 +65,7 @@ Alright, let's cut through the marketing fluff. Both companies dial phones [for 
 
 **The biggest difference?** [SalesRoads](https://salesroads.com) runs a call center model. They've got 150+ reps handling everything from SaaS demos to insurance leads. Your real estate campaign gets the same generic treatment as someone selling accounting software.
 
-[Televista's](/services.html) approach is completely different. We've onboarded [200+ clients over the past two years](https://televistaleadgeneration.com/blog/2026/04/04/cold-calling-roi-conversion-rates-2026), and every single one gets a custom playbook. Not templates — actual strategy built around your market, your price points, your conversion process.
+[Televista's](/services.html) approach is completely different. We've onboarded [500+ clients across niches](https://televistaleadgeneration.com/blog/2026/04/04/cold-calling-roi-conversion-rates-2026), and every single one gets a custom playbook. Not templates — actual strategy built around your market, your price points, your conversion process.
 
 Here's what that looks like in practice. SalesRoads uses their standard methodology: [outbound calling, outbound email, and list building](https://salesroads.com/outsourcing/appointment-setting-pricing-models). Cookie-cutter stuff that works okay for B2B tech but falls flat [with motivated sellers](https://televistaleadgeneration.com/blog/2025/10/17/how-to-build-trust-with-motivated-sellers-on-the-phone/).
 

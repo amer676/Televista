@@ -12,10 +12,10 @@ Televista operates as your in-house outbound calling team — trained, managed, 
 
 ### Key Metrics
 
-- 10,000+ daily outbound calls
-- 1,500+ leads delivered per month
+- 80,000+ daily outbound calls
+- 4,000+ leads delivered per month
 - 13% close rate on qualified leads
-- 16+ active happy clients
+- 500+ clients served across real estate, home services, insurance, and B2B
 
 ### Client Testimonials
 
@@ -129,8 +129,8 @@ Televista was started because too many businesses were struggling with inconsist
 
 ### Team Structure
 
-- 25 active trained callers: fluent, dynamically trained to handle conversations naturally
-- 10 standby callers: fully trained and ready to scale up capacity on demand
+- 80+ active trained callers: fluent, dynamically trained to handle conversations naturally
+- 20 standby callers: fully trained and ready to scale up capacity on demand
 - Acquisition managers: experienced in sales pipelines, working to optimize conversion rates
 - QA team: dedicated quality assurance monitoring calls, providing feedback, ensuring consistently high performance
 - Opportunity & success team: focused on maximizing results and ensuring every opportunity is properly handled
@@ -252,7 +252,7 @@ Everything is included in the monthly retainer: trained callers, CallTools diale
 ## Frequently Asked Questions
 
 Q: What makes Televista different?
-A: Televista combines fully trained fluent callers with bespoke AI software — including a county data platform, AI enrichment, AI lead scoring, and predictive ML targeting. Agents are trained dynamically to improvise and connect (not script-readers). The agency runs n8n and Zapier automations, Twilio SMS campaigns, and offers double qualification with experienced acquisition callers. 25 active callers and 10 on standby for instant scaling. Televista operates as if it were the client's own in-house team with full management, weekly reports, and weekly strategy meetings.
+A: Televista combines fully trained fluent callers with bespoke AI software — including a county data platform, AI enrichment, AI lead scoring, and predictive ML targeting. Agents are trained dynamically to improvise and connect (not script-readers). The agency runs n8n and Zapier automations, Twilio SMS campaigns, and offers double qualification with experienced acquisition callers. 80+ active callers and 20 on standby for instant scaling. Televista operates as if it were the client's own in-house team with full management, weekly reports, and weekly strategy meetings.
 
 Q: What services are included?
 A: Cold calling and appointment setting, AI-powered lead scoring, data enrichment from county records with stacked filters, skip tracing, Twilio SMS campaigns, CRM integration (GoHighLevel, HubSpot, Salesforce, REsimpli, Follow Up Boss, and more), n8n & Zapier workflow automation, double qualification with acquisition callers, predictive ML targeting, SEO services, and full end-to-end management with analytics. Output: 2-3 appointments per full-time caller per day.
