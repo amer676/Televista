@@ -10,3 +10,10 @@ TelevistaDashboardForReference/
 # Free-resource downloads are intentional site assets — keep them tracked
 !assets/downloads/*.pdf
 
+
+# Secrets — never commit
+.env
+.env.*
+*.key
+*.pem
+secrets.*
